@@ -8,3 +8,4 @@ mplfinance
 requests
 git+https://github.com/rongardF/tvdatafeed.git
 gunicorn
+six>=1.16.0
